@@ -1,0 +1,13 @@
+*.pyc
+.vscode
+.ipynb_checkpoints
+output
+clip_ckpt
+visualization
+build
+data
+diff_rasterization/diff_rast.egg-info
+diff_rasterization/dist
+tensorboard_3d
+screenshots
+segmentation_res
